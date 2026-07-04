@@ -1,0 +1,21 @@
+{
+  "name": "calculator-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davinoutang/calculator-node.js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Davinoutang/calculator-node.js/issues"
+  },
+  "homepage": "https://github.com/Davinoutang/calculator-node.js#readme"
+}
